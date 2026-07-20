@@ -2,16 +2,13 @@
 A modular C project for calculating CGPA.
 Build:
 ```
-chmod +x make.sh
-./make.sh
+.\make.ps1
 ```
 Test:
 ```
-chmod +x test.sh
-./test.sh
+.\test.ps1
 ```
 Run:
 ```
-chmod +x calculator.out
-./calculator.out
+.\calculator.exe
 ```
